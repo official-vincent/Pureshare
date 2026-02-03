@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pureshare • Ultra-Fast HD Transfers</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page">
+      <header class="nav">
+        <div class="logo">
+          <span class="logo-mark">◈</span>
+          <span>Pureshare</span>
+        </div>
+        <nav>
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="#pricing">Pricing</a>
+        </nav>
+        <button class="cta ghost">Start free</button>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-text">
+            <p class="eyebrow">HD transfers, elevated.</p>
+            <h1>Send images & videos in studio quality — online or offline.</h1>
+            <p class="lead">
+              Pureshare preserves every pixel, every frame, and every detail while delivering the
+              fastest local transfers in Kenya. Try it free for 7 days, then only KSh 79.
+            </p>
+            <div class="hero-actions">
+              <button class="cta">Start 7-day free trial</button>
+              <button class="cta ghost">Watch demo</button>
+            </div>
+            <div class="trust-row">
+              <div>
+                <h3>8x</h3>
+                <p>Faster than Bluetooth</p>
+              </div>
+              <div>
+                <h3>0%</h3>
+                <p>Quality loss</p>
+              </div>
+              <div>
+                <h3>24/7</h3>
+                <p>Offline mode ready</p>
+              </div>
+            </div>
+          </div>
+          <div class="hero-panel">
+            <div class="panel-header">
+              <h2>Transfer Studio</h2>
+              <div class="mode-toggle" role="tablist">
+                <button class="mode active" data-mode="online">Online</button>
+                <button class="mode" data-mode="offline">Offline</button>
+              </div>
+            </div>
+            <div class="drop-zone" id="dropZone">
+              <div>
+                <h3>Drop files to boost quality</h3>
+                <p>Images, 4K videos, RAWs — auto-enhanced on the fly.</p>
+              </div>
+              <button class="cta ghost" id="uploadButton">Choose files</button>
+            </div>
+            <div class="transfer-meta">
+              <div>
+                <span>Quality lock</span>
+                <strong>Crystal HD</strong>
+              </div>
+              <div>
+                <span>Speed</span>
+                <strong id="speedValue">1.2 GB/s</strong>
+              </div>
+              <div>
+                <span>Peer link</span>
+                <strong>Ready</strong>
+              </div>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" id="progressBar"></div>
+              <span id="progressLabel">0% synced</span>
+            </div>
+            <div class="chip-row">
+              <span>Lossless</span>
+              <span>Auto-resume</span>
+              <span>Private sessions</span>
+              <span>Smart compression</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="feature-grid" id="features">
+          <article>
+            <h3>Pixel-perfect transport</h3>
+            <p>Adaptive transport keeps every detail intact, even when switching between offline and online routes.</p>
+          </article>
+          <article>
+            <h3>Instant device pairing</h3>
+            <p>Tap-to-pair makes your phone, laptop, and camera behave like one studio network.</p>
+          </article>
+          <article>
+            <h3>Smart vault share</h3>
+            <p>Send a secure link or sync offline via Wi-Fi Direct — your recipients choose the fastest path.</p>
+          </article>
+        </section>
+
+        <section class="flow" id="how">
+          <div>
+            <h2>Built for speed, designed for joy.</h2>
+            <p>
+              Pureshare switches between mesh transfer, local relay, and cloud burst without you doing
+              anything. That means ultra-fast, ultra-clean transfers — anywhere.
+            </p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <span>01</span>
+              <h4>Drop files</h4>
+              <p>Drag files or capture directly from your camera roll.</p>
+            </div>
+            <div class="step">
+              <span>02</span>
+              <h4>Choose route</h4>
+              <p>Automatic mode selects the fastest connection.</p>
+            </div>
+            <div class="step">
+              <span>03</span>
+              <h4>Deliver</h4>
+              <p>Recipients download with the same quality you uploaded.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="pricing" id="pricing">
+          <div class="pricing-card">
+            <h2>Free for 7 days</h2>
+            <p>Enjoy unlimited HD transfers, all tools unlocked.</p>
+            <div class="price">KSh 0</div>
+            <button class="cta">Start trial</button>
+          </div>
+          <div class="pricing-card highlight">
+            <div class="badge">Most loved</div>
+            <h2>Creator plan</h2>
+            <p>After your trial, keep Pureshare for only:</p>
+            <div class="price">KSh 79</div>
+            <ul>
+              <li>Unlimited quality transfers</li>
+              <li>Offline relay sessions</li>
+              <li>Team vault access</li>
+            </ul>
+            <button class="cta">Go premium</button>
+          </div>
+          <div class="pricing-card">
+            <h2>Studio plus</h2>
+            <p>Need enterprise-grade transfer networks?</p>
+            <div class="price">Talk to us</div>
+            <button class="cta ghost">Schedule call</button>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div>
+          <h3>Pureshare</h3>
+          <p>Ultra-fast, ultra-clean transfers built for creators.</p>
+        </div>
+        <div>
+          <p>Offline-first. Online-optimized. Always lossless.</p>
+          <button class="cta ghost">Download app</button>
+        </div>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
